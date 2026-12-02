@@ -4,7 +4,7 @@
 [![license](https://img.shields.io/npm/l/bank-exchange-rates-mcp.svg)](https://github.com/AllRates-Today/bank-exchange-rates-mcp/blob/main/LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-server-1b7a40.svg)](https://modelcontextprotocol.io)
 
-**An MCP server that gives Claude, Cursor, Windsurf and any other AI agent the real bank exchange rates.** It returns the buying rate and selling rate each commercial bank shows on its own website (telegraphic transfer, cash notes and card boards) for 1,219 banks in 124 countries, with the spread and the central bank's official rate next to every row.
+**An MCP server that gives Claude, Cursor, Windsurf and any other AI agent the real bank exchange rates.** It returns the buying rate and selling rate each commercial bank shows on its own website (telegraphic transfer, cash notes and card boards) for 1,223 banks in 124 countries, with the spread and the central bank's official rate next to every row.
 
 Ask your assistant things like:
 
