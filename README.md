@@ -1,4 +1,4 @@
-# Bank Exchange Rates MCP Server: live buy and sell rates from 1,219 commercial banks
+# Bank Exchange Rates MCP Server: live buy and sell rates from 1,223 commercial banks
 
 [![npm version](https://img.shields.io/npm/v/bank-exchange-rates-mcp.svg)](https://www.npmjs.com/package/bank-exchange-rates-mcp)
 [![license](https://img.shields.io/npm/l/bank-exchange-rates-mcp.svg)](https://github.com/AllRates-Today/bank-exchange-rates-mcp/blob/main/LICENSE)
@@ -18,7 +18,7 @@ Agents should fetch rates, not guess them. Bank rates move through the day and d
 
 ## 🚀 Features
 
-- 🏦 **1,219 commercial banks, 124 countries:** India, UAE, Singapore, Hong Kong, the UK, the US, Germany, Australia, Sri Lanka, Pakistan, the Philippines, Vietnam and more
+- 🏦 **1,223 commercial banks, 124 countries:** India, UAE, Singapore, Hong Kong, the UK, the US, Germany, Australia, Sri Lanka, Pakistan, the Philippines, Vietnam and more
 - 💱 **Buy and sell rates** per 1 unit of foreign currency, in the local currency, read hourly from each bank's page
 - 📊 **Spread and official rate** on every row (`spread_pct`, `official`, `vs_official_pct`)
 - 🏆 **Bank comparison:** every bank in a country ranked best first for one currency
